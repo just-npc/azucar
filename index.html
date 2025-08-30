@@ -9,32 +9,16 @@
 </head>
 
 <body>
-  <header>
-    <h2>Notes App</h2>
-  </header>
-  <!-- <blog-list></blog-list> -->
+  <custom-header></custom-header>
 
   <main>
     <custom-form></custom-form>
-    <!-- <form autocomplete="off">
-      <div class="form-group">
-        <label for="notesTitle">Notes Title</label>
-        <br>
-        <input type="text" id="notesTitle" minlength="6" pattern="^(?![_.])(?!.*[_.]{2})[a-zA-Z0-9._]+(?<![_.])$"
-          aria-describedby="notesTitleValidation" required>
-        <p id="notesTitleValidation" class="validation-message" aria-live="polite"></p>
-
-        <br>
-        <label for="notesContent">Notes Content</label>
-        <br>
-        <textarea id="notesContent" minlength="6" aria-describedby="notesContentValidation" required></textarea>
-        <p id="notesContentValidation" class="validation-message" aria-live="polite"></p>
-        <button type="submit" class="btn">Add Notes</button>
-      </div>
-    </form> -->
+    <notes-list></notes-list>
   </main>
 
-  <script type="module" src="dist/main.js"></script>
+  <custom-footer></custom-footer>
+
+  <script type="module" src="src/main.js"></script>
 </body>
 
 </html>
